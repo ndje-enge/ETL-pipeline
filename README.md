@@ -19,7 +19,7 @@ A modern data engineering project demonstrating a complete ELT pipeline using **
 
 ---
 
-## Project Overview
+## 1. Project Overview
 
 This project implements a data pipeline that:
 - Extracts data from Snowflake's TPC-H sample dataset
@@ -29,7 +29,7 @@ This project implements a data pipeline that:
 
 ---
 
-## 1. Snowflake RBAC Setup
+## 2. Snowflake RBAC Setup
 
 The first step involves setting up Role-Based Access Control (RBAC) in Snowflake. This includes creating:
 
@@ -70,7 +70,7 @@ GRANT ROLE dbt_role TO USER dbt_user;
 
 ---
 
-## 2. dbt Project Configuration
+## 3. dbt Project Configuration
 
 The `dbt_project.yml` file defines the project structure and model configurations:
 
@@ -103,7 +103,7 @@ models:
 
 ---
 
-## 3. Staging and Source Models
+## 4. Staging and Source Models
 
 ### Source Definition
 
@@ -163,7 +163,7 @@ from
 
 ---
 
-## 4. Fact Tables and Data Marts
+## 5. Fact Tables and Data Marts
 
 ### Data Flow Architecture
 
@@ -241,7 +241,7 @@ order by order_date
 
 ---
 
-## 5. dbt Macros
+## 6. dbt Macros
 
 Custom macros encapsulate reusable business logic. The `discounted_amount` macro calculates discount amounts:
 
@@ -264,7 +264,7 @@ This macro:
 
 ---
 
-## 6. Generic and Singular Tests
+## 7. Generic and Singular Tests
 
 ### Generic Tests
 
@@ -313,7 +313,7 @@ where item_discount_amount > 0
 
 ---
 
-## 7. Orchestration with Airflow
+## 8. Orchestration with Airflow
 
 The pipeline is orchestrated using **Apache Airflow** with **Cosmos** (Astronomer's dbt integration).
 
